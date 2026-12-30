@@ -45,13 +45,13 @@ The app listens inside the container to port `3000` and doesn't provide HTTPs, y
 Run using:
 
 ```bash
-docker run -p 3000:3000 ghcr.io/sheodox/alexandrite:latest
+docker run -p 3000:3000 ghcr.io/omblivious/alexandrite:latest
 ```
 
 Or, with some customized options:
 
 ```bash
-docker run -p 3000:3000 --env 'ALEXANDRITE_DEFAULT_INSTANCE=programming.dev' ghcr.io/sheodox/alexandrite:latest
+docker run -p 3000:3000 --env 'ALEXANDRITE_DEFAULT_INSTANCE=programming.dev' ghcr.io/omblivious/alexandrite:latest
 ```
 
 Or as part of a docker compose setup:
@@ -61,7 +61,7 @@ version: '3.7'
 services:
   # ...
   alexandrite:
-    image: ghcr.io/sheodox/alexandrite:latest
+    image: ghcr.io/omblivious/alexandrite:latest
     ports:
       - 3000:3000
     environment:
