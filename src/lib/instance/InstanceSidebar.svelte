@@ -115,7 +115,7 @@
 		},
 		{
 			label: 'Alexandrite Github',
-			href: 'https://github.com/sheodox/alexandrite',
+			href: 'https://github.com/omblivious/alexandrite',
 			icon: 'github',
 			iconVariant: 'brands'
 		}

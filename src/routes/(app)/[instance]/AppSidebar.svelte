@@ -19,7 +19,7 @@
 	<Stack cl="mx-2 sx-badge-gray sx-font-size-2" dir="r" align="center" gap={1}>
 		<Logo size="tiny" />
 		<span class="fw-normal">Powered by</span>
-		<ExternalLink href="https://github.com/sheodox/alexandrite">Alexandrite</ExternalLink>
+		<ExternalLink href="https://github.com/omblivious/alexandrite">Alexandrite</ExternalLink>
 	</Stack>
 	<nav class="sx-sidebar-simple-links p-0 mt-4">
 		<Stack dir="c" gap={4}>
