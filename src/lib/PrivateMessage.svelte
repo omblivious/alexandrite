@@ -95,7 +95,7 @@
 {/if}
 
 <script lang="ts">
-	import { Stack, createAutoExpireToast } from 'sheodox-ui';
+	import { Stack, createAutoExpireToast } from '@omblivious/sheodox-ui';
 	import RelativeTime from './RelativeTime.svelte';
 	import Markdown from './Markdown.svelte';
 	import type { PrivateMessageView } from 'lemmy-js-client';

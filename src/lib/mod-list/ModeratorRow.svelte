@@ -12,7 +12,7 @@
 </li>
 
 <script lang="ts">
-	import { Stack } from 'sheodox-ui';
+	import { Stack } from '@omblivious/sheodox-ui';
 	import UserLink from '$lib/UserLink.svelte';
 	import type { CommunityModeratorView } from 'lemmy-js-client';
 	import { nameAtInstance } from '$lib/nav-utils';

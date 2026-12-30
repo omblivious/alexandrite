@@ -27,6 +27,6 @@
 </div>
 
 <script lang="ts">
-	import { Stack } from 'sheodox-ui';
+	import { Stack } from '@omblivious/sheodox-ui';
 	export let cl = '';
 </script>

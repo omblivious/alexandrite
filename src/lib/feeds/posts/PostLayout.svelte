@@ -157,7 +157,7 @@
 {/if}
 
 <script lang="ts">
-	import { Stack, Tooltip, Icon, createAutoExpireToast } from 'sheodox-ui';
+	import { Stack, Tooltip, Icon, createAutoExpireToast } from '@omblivious/sheodox-ui';
 	import { getAppContext } from '$lib/app-context';
 	import { getSettingsContext, type PostPreviewLayout } from '$lib/settings-context';
 	import CardPostPreview from './previews/CardPostPreview.svelte';

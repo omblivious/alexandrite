@@ -27,7 +27,7 @@
 </NavDropdown>
 
 <script lang="ts">
-	import { NavDropdown, Icon } from 'sheodox-ui';
+	import { NavDropdown, Icon } from '@omblivious/sheodox-ui';
 	import { instance, profile, profiles, switchToInstanceDefaultProfile } from '$lib/profiles/profiles';
 	import { createEventDispatcher } from 'svelte';
 	import { logout } from '$lib/settings/auth';

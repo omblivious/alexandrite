@@ -17,7 +17,7 @@
 </div>
 
 <script lang="ts">
-	import { genId } from 'sheodox-ui/util';
+	import { genId } from '@omblivious/sheodox-ui/util';
 	const id = genId();
 	interface Option {
 		value: string;

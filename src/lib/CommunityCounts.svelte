@@ -11,7 +11,7 @@
 </Stack>
 
 <script lang="ts">
-	import { Stack, Tooltip, Icon } from 'sheodox-ui';
+	import { Stack, Tooltip, Icon } from '@omblivious/sheodox-ui';
 	import type { CommunityView } from 'lemmy-js-client';
 
 	export let communityView: CommunityView;

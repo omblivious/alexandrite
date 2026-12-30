@@ -73,7 +73,7 @@
 </div>
 
 <script lang="ts">
-	import { Stack, Select } from 'sheodox-ui';
+	import { Stack, Select } from '@omblivious/sheodox-ui';
 	import FeedNav from '$lib/FeedNav.svelte';
 	import {
 		NormalFeedTypeOptions,

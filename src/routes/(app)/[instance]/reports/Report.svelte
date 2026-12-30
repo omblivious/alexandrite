@@ -62,7 +62,7 @@
 </div>
 
 <script lang="ts">
-	import { Stack, MenuButton, Icon } from 'sheodox-ui';
+	import { Stack, MenuButton, Icon } from '@omblivious/sheodox-ui';
 	import BusyButton from '$lib/BusyButton.svelte';
 	import BanButton from './BanButton.svelte';
 	import RelativeTime from '$lib/RelativeTime.svelte';

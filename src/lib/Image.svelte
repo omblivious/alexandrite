@@ -79,7 +79,7 @@
 </script>
 
 <script lang="ts">
-	import { Icon } from 'sheodox-ui';
+	import { Icon } from '@omblivious/sheodox-ui';
 	import { getSettingsContext } from './settings-context';
 	export let src: string;
 	export let mode: 'thumbnail' | 'full' = 'full';

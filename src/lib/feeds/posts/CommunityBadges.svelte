@@ -12,7 +12,7 @@
 {/if}
 
 <script lang="ts">
-	import { Tooltip, Stack } from 'sheodox-ui';
+	import { Tooltip, Stack } from '@omblivious/sheodox-ui';
 	import type { Community } from 'lemmy-js-client';
 
 	export let community: Community;

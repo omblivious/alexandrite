@@ -79,7 +79,7 @@
 </article>
 
 <script lang="ts">
-	import { Stack, Icon, ExternalLink, Accordion } from 'sheodox-ui';
+	import { Stack, Icon, ExternalLink, Accordion } from '@omblivious/sheodox-ui';
 	import Sidebar from '$lib/Sidebar.svelte';
 	import NameAtInstance from '$lib/NameAtInstance.svelte';
 	import CommunityCounts from './CommunityCounts.svelte';

@@ -32,7 +32,7 @@
 <script lang="ts">
 	import type { ExtraAction } from './utils';
 	import Spinner from './Spinner.svelte';
-	import { Icon, ripple } from 'sheodox-ui';
+	import { Icon, ripple } from '@omblivious/sheodox-ui';
 
 	export let action: ExtraAction;
 	export let cl = '';

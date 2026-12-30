@@ -1,6 +1,6 @@
 import { error } from '@sveltejs/kit';
 import { LemmyHttp } from 'lemmy-js-client';
-import { createAutoExpireToast } from 'sheodox-ui';
+import { createAutoExpireToast } from '@omblivious/sheodox-ui';
 import { getMessageFromError } from './error-messages';
 import { profile } from './profiles/profiles';
 import { get } from 'svelte/store';

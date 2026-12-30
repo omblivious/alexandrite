@@ -7,7 +7,7 @@
 <script>
 	import { getAppContext } from '$lib/app-context';
 	import Markdown from '$lib/Markdown.svelte';
-	import { Layout } from 'sheodox-ui';
+	import { Layout } from '@omblivious/sheodox-ui';
 	import { profile } from '$lib/profiles/profiles';
 
 	const { siteMeta } = getAppContext();

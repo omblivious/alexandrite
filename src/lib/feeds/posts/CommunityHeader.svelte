@@ -12,7 +12,7 @@
 </FeedHeader>
 
 <script lang="ts">
-	import { Stack } from 'sheodox-ui';
+	import { Stack } from '@omblivious/sheodox-ui';
 	import FeedHeader from './FeedHeader.svelte';
 	import CommunityBadges from './CommunityBadges.svelte';
 	import NameAtInstance from '$lib/NameAtInstance.svelte';

@@ -11,7 +11,7 @@
 <script lang="ts">
 	import type { Community } from 'lemmy-js-client';
 	import { nameAtInstance } from '$lib/nav-utils';
-	import { Stack } from 'sheodox-ui';
+	import { Stack } from '@omblivious/sheodox-ui';
 	import SidebarSub from './SidebarSub.svelte';
 
 	export let title: string;

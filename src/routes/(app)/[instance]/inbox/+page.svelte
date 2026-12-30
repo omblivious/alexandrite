@@ -76,7 +76,7 @@
 </Stack>
 
 <script lang="ts">
-	import { Stack, Select, Icon } from 'sheodox-ui';
+	import { Stack, Select, Icon } from '@omblivious/sheodox-ui';
 	import { InboxListings, InboxSortOptions, InboxTypes } from '$lib/feed-filters';
 	import Comment from '$lib/comments/Comment.svelte';
 	import PrivateMessage from '$lib/PrivateMessage.svelte';

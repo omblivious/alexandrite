@@ -11,7 +11,7 @@
 </Modal>
 
 <script lang="ts">
-	import { Modal, TextInput } from 'sheodox-ui';
+	import { Modal, TextInput } from '@omblivious/sheodox-ui';
 	import { createEventDispatcher } from 'svelte';
 	import BusyButton from './BusyButton.svelte';
 

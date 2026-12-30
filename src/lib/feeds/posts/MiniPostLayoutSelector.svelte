@@ -28,7 +28,7 @@
 </Tooltip>
 
 <script lang="ts">
-	import { MenuButton, Icon, Tooltip } from 'sheodox-ui';
+	import { MenuButton, Icon, Tooltip } from '@omblivious/sheodox-ui';
 	import { getSettingsContext, PostPreviewLayoutOptions } from '$lib/settings-context';
 
 	const { postPreviewLayout } = getSettingsContext();

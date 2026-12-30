@@ -51,7 +51,7 @@
 </Stack>
 
 <script lang="ts">
-	import { Stack, Select } from 'sheodox-ui';
+	import { Stack, Select } from '@omblivious/sheodox-ui';
 	import { ReportFeedStateOptions, ReportFeedTypeOptions } from '$lib/feed-filters.js';
 	import { getAppContext } from '$lib/app-context.js';
 	import {

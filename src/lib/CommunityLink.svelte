@@ -97,7 +97,7 @@
 </svelte:element>
 
 <script lang="ts">
-	import { Stack, Tooltip } from 'sheodox-ui';
+	import { Stack, Tooltip } from '@omblivious/sheodox-ui';
 	import Avatar from './Avatar.svelte';
 	import Image from './Image.svelte';
 	import { nameAtInstance } from './nav-utils';

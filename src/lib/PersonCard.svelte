@@ -43,7 +43,7 @@
 </div>
 
 <script lang="ts">
-	import { Stack, Icon } from 'sheodox-ui';
+	import { Stack, Icon } from '@omblivious/sheodox-ui';
 	import NameAtInstance from '$lib/NameAtInstance.svelte';
 	import Image from '$lib/Image.svelte';
 	import { nameAtInstance } from '$lib/nav-utils';

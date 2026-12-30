@@ -12,7 +12,7 @@
 </Stack>
 
 <script lang="ts">
-	import { Stack, Icon } from 'sheodox-ui';
+	import { Stack, Icon } from '@omblivious/sheodox-ui';
 	import { page } from '$app/stores';
 	import { invalidateAll } from '$app/navigation';
 </script>

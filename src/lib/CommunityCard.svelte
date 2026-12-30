@@ -48,7 +48,7 @@
 </div>
 
 <script lang="ts">
-	import { Stack } from 'sheodox-ui';
+	import { Stack } from '@omblivious/sheodox-ui';
 	import NameAtInstance from '$lib/NameAtInstance.svelte';
 	import Image from '$lib/Image.svelte';
 	import CommunityBadges from '$lib/feeds/posts/CommunityBadges.svelte';

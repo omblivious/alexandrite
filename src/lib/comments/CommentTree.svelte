@@ -88,7 +88,7 @@
 </Stack>
 
 <script lang="ts">
-	import { Stack } from 'sheodox-ui';
+	import { Stack } from '@omblivious/sheodox-ui';
 	import Comment from './Comment.svelte';
 	import VirtualFeed from '../VirtualFeed.svelte';
 	import { createEventDispatcher } from 'svelte';

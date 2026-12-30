@@ -28,7 +28,7 @@
 </Stack>
 
 <script lang="ts">
-	import { Stack } from 'sheodox-ui';
+	import { Stack } from '@omblivious/sheodox-ui';
 	import PostBadges from '$lib/PostBadges.svelte';
 	import type { PostView } from 'lemmy-js-client';
 	import { createEventDispatcher } from 'svelte';

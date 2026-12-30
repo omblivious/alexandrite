@@ -67,7 +67,7 @@
 </Stack>
 
 <script lang="ts">
-	import { Stack } from 'sheodox-ui';
+	import { Stack } from '@omblivious/sheodox-ui';
 	import VoteBreakdown from '$lib/VoteBreakdown.svelte';
 	import Report from './Report.svelte';
 	import type { BanFromCommunityResponse, PostReportView } from 'lemmy-js-client';

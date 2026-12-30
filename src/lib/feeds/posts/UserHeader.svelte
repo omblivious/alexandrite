@@ -30,7 +30,7 @@
 </FeedHeader>
 
 <script lang="ts">
-	import { Stack, Icon } from 'sheodox-ui';
+	import { Stack, Icon } from '@omblivious/sheodox-ui';
 	import FeedHeader from './FeedHeader.svelte';
 	import NameAtInstance from '$lib/NameAtInstance.svelte';
 	import UserBadges from './UserBadges.svelte';

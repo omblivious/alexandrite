@@ -88,7 +88,7 @@
 <a href="/about" class="text-align-center inline-link">About Alexandrite / Support Development</a>
 
 <script lang="ts">
-	import { Alert, Icon, TextInput, Stack, ExternalLink } from 'sheodox-ui';
+	import { Alert, Icon, TextInput, Stack, ExternalLink } from '@omblivious/sheodox-ui';
 	import BusyButton from '$lib/BusyButton.svelte';
 	import Separator from '$lib/Separator.svelte';
 	import Title from '$lib/Title.svelte';

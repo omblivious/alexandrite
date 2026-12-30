@@ -41,7 +41,7 @@
 </Tooltip>
 
 <script lang="ts">
-	import { Stack, Icon, Tooltip } from 'sheodox-ui';
+	import { Stack, Icon, Tooltip } from '@omblivious/sheodox-ui';
 	export let score: number;
 	export let upvotes: number;
 	export let downvotes: number;

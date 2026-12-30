@@ -24,7 +24,7 @@
 
 <script lang="ts">
 	import PostCompose from '$lib/PostCompose.svelte';
-	import { Breadcrumbs } from 'sheodox-ui';
+	import { Breadcrumbs } from '@omblivious/sheodox-ui';
 	import Title from '$lib/Title.svelte';
 	import { createStatefulForm } from '$lib/utils.js';
 	import { goto } from '$app/navigation';

@@ -33,7 +33,7 @@
 </div>
 
 <script lang="ts">
-	import { Stack } from 'sheodox-ui';
+	import { Stack } from '@omblivious/sheodox-ui';
 	import { createEventDispatcher } from 'svelte';
 	import BusyButton from '../BusyButton.svelte';
 	import MarkdownEditor from '../MarkdownEditor.svelte';

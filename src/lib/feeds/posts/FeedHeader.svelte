@@ -85,7 +85,7 @@
 </section>
 
 <script lang="ts">
-	import { Stack, Icon } from 'sheodox-ui';
+	import { Stack, Icon } from '@omblivious/sheodox-ui';
 	import Image from '$lib/Image.svelte';
 	import { getAppContext } from '$lib/app-context';
 	import { parseDate } from '$lib/utils';

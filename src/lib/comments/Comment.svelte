@@ -209,7 +209,7 @@
 {/if}
 
 <script lang="ts">
-	import { Stack, Tooltip, Icon, createAutoExpireToast } from 'sheodox-ui';
+	import { Stack, Tooltip, Icon, createAutoExpireToast } from '@omblivious/sheodox-ui';
 	import UserLink from '../UserLink.svelte';
 	import Markdown from '../Markdown.svelte';
 	import VoteButtons from '../VoteButtons.svelte';

@@ -53,7 +53,7 @@
 </article>
 
 <script lang="ts">
-	import { Stack, Tooltip, Icon, Accordion } from 'sheodox-ui';
+	import { Stack, Tooltip, Icon, Accordion } from '@omblivious/sheodox-ui';
 	import Markdown from '$lib/Markdown.svelte';
 	import Image from './Image.svelte';
 

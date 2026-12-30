@@ -15,7 +15,7 @@
 </Layout>
 
 <script lang="ts">
-	import { Layout, LinkTabList } from 'sheodox-ui';
+	import { Layout, LinkTabList } from '@omblivious/sheodox-ui';
 	import Title from '$lib/Title.svelte';
 	import { afterNavigate } from '$app/navigation';
 	import { profile } from '$lib/profiles/profiles';

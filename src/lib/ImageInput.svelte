@@ -61,13 +61,13 @@
 </div>
 
 <script lang="ts">
-	import { Icon } from 'sheodox-ui';
+	import { Icon } from '@omblivious/sheodox-ui';
 	import type { UploadImageResponse } from 'lemmy-js-client';
 	import { createEventDispatcher } from 'svelte';
 	import { profile } from './profiles/profiles';
 	import UploadedMedia from './UploadedMedia.svelte';
 	import Spinner from './Spinner.svelte';
-	import { genId } from 'sheodox-ui/util';
+	import { genId } from '@omblivious/sheodox-ui/util';
 
 	export let label = 'Image';
 	export let showCurrentUpload = false;

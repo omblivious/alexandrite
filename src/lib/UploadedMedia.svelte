@@ -78,7 +78,7 @@
 	import { copyToClipboard } from './utils';
 	import { createEventDispatcher } from 'svelte';
 	import { profile } from './profiles/profiles';
-	import { createAutoExpireToast } from 'sheodox-ui';
+	import { createAutoExpireToast } from '@omblivious/sheodox-ui';
 	import { hasImageExtension, hasVideoExtension } from './feeds/posts/post-utils';
 	import Avatar from './Avatar.svelte';
 

@@ -30,7 +30,7 @@
 </Tooltip>
 
 <script lang="ts">
-	import { NavDropdown, Tooltip, Icon } from 'sheodox-ui';
+	import { NavDropdown, Tooltip, Icon } from '@omblivious/sheodox-ui';
 	import { profile } from '$lib/profiles/profiles';
 
 	let links: {

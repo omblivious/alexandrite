@@ -30,8 +30,8 @@
 </Fieldset>
 
 <script lang="ts">
-	import { Fieldset, Icon } from 'sheodox-ui';
-	import { genId } from 'sheodox-ui/util';
+	import { Fieldset, Icon } from '@omblivious/sheodox-ui';
+	import { genId } from '@omblivious/sheodox-ui/util';
 
 	export let options: { value: string | null; label: string; description?: string }[];
 	export let legend: string;

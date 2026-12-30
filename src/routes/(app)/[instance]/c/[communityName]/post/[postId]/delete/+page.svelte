@@ -28,7 +28,7 @@
 </Stack>
 
 <script lang="ts">
-	import { Stack } from 'sheodox-ui';
+	import { Stack } from '@omblivious/sheodox-ui';
 	import PostLayout from '$lib/feeds/posts/PostLayout.svelte';
 	import BusyButton from '$lib/BusyButton.svelte';
 	import { createStatefulAction } from '$lib/utils.js';

@@ -63,7 +63,7 @@
 </div>
 
 <script lang="ts">
-	import { Stack, Icon, MenuButton, Tooltip } from 'sheodox-ui';
+	import { Stack, Icon, MenuButton, Tooltip } from '@omblivious/sheodox-ui';
 	import {
 		profile as currentProfile,
 		instanceDefaultProfileId,

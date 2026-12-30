@@ -72,7 +72,7 @@
 </Layout>
 
 <script lang="ts">
-	import { Layout, ExternalLink } from 'sheodox-ui';
+	import { Layout, ExternalLink } from '@omblivious/sheodox-ui';
 	import { profile } from '$lib/profiles/profiles';
 	import Title from '$lib/Title.svelte';
 </script>

@@ -69,7 +69,7 @@
 </Stack>
 
 <script lang="ts">
-	import { Icon, Stack, Accordion } from 'sheodox-ui';
+	import { Icon, Stack, Accordion } from '@omblivious/sheodox-ui';
 	import Blocks from './Blocks.svelte';
 	import CommunityBlock from './CommunityBlock.svelte';
 	import PersonBlock from './PersonBlock.svelte';

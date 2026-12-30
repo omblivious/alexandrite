@@ -83,7 +83,7 @@
 
 <script lang="ts">
 	import Markdown from '$lib/Markdown.svelte';
-	import { Alert, Icon, ExternalLink, Stack, Fieldset, TextInput, Checkbox, createAutoExpireToast } from 'sheodox-ui';
+	import { Alert, Icon, ExternalLink, Stack, Fieldset, TextInput, Checkbox, createAutoExpireToast } from '@omblivious/sheodox-ui';
 	import Title from '$lib/Title.svelte';
 	import { onMount } from 'svelte';
 	import BusyButton from '$lib/BusyButton.svelte';

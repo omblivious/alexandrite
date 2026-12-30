@@ -27,7 +27,7 @@
 {/if}
 
 <script lang="ts">
-	import { Tooltip, MenuButton, Icon } from 'sheodox-ui';
+	import { Tooltip, MenuButton, Icon } from '@omblivious/sheodox-ui';
 	import type { ExtraAction } from './utils';
 	import ExtraActionButton from './ExtraActionButton.svelte';
 

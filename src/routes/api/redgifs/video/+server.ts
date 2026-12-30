@@ -13,12 +13,12 @@ export const GET: RequestHandler = async ({ url, request }) => {
 	}
 	const range = request.headers.get('range');
 	const res = await fetch(target, {
-		headers: range ? { range } : {},
+		headers: range ? { range } : {}
 	});
 	const headers: Record<string, string> = {
 		'content-type': res.headers.get('content-type') ?? 'video/mp4',
 		'accept-ranges': 'bytes',
-		'cache-control': 'public, max-age=86400',
+		'cache-control': 'public, max-age=86400'
 	};
 	const contentRange = res.headers.get('content-range');
 	if (contentRange) headers['content-range'] = contentRange;

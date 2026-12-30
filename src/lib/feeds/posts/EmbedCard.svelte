@@ -32,7 +32,7 @@
 {/if}
 
 <script lang="ts">
-	import { Icon, Stack } from 'sheodox-ui';
+	import { Icon, Stack } from '@omblivious/sheodox-ui';
 	import PrettyExternalLink from '$lib/PrettyExternalLink.svelte';
 
 	export let title: string | undefined = undefined;

@@ -45,7 +45,7 @@
 </Layout>
 
 <script lang="ts">
-	import { Stack, Select, Layout } from 'sheodox-ui';
+	import { Stack, Select, Layout } from '@omblivious/sheodox-ui';
 	import CommunityCard from '$lib/CommunityCard.svelte';
 	import { ListingOptions, PostSortOptions } from '$lib/feed-filters';
 	import VirtualFeed from '$lib/VirtualFeed.svelte';

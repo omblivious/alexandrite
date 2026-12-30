@@ -19,7 +19,7 @@
 </section>
 
 <script lang="ts">
-	import { Stack, Icon } from 'sheodox-ui';
+	import { Stack, Icon } from '@omblivious/sheodox-ui';
 	import Spinner from '$lib/Spinner.svelte';
 
 	export let message: string;

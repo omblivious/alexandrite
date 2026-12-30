@@ -105,7 +105,7 @@
 <script lang="ts">
 	import { afterNavigate, goto } from '$app/navigation';
 	import { derived } from 'svelte/store';
-	import { Stack, focus } from 'sheodox-ui';
+	import { Stack, focus } from '@omblivious/sheodox-ui';
 	import PostFeed from '$lib/feeds/posts/PostFeed.svelte';
 	import InstanceSidebar from '$lib/instance/InstanceSidebar.svelte';
 	import OverlayPost from '$lib/OverlayPost.svelte';

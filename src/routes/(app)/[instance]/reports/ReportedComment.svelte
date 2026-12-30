@@ -77,7 +77,7 @@
 </Stack>
 
 <script lang="ts">
-	import { Stack } from 'sheodox-ui';
+	import { Stack } from '@omblivious/sheodox-ui';
 	import Markdown from '$lib/Markdown.svelte';
 	import Report from './Report.svelte';
 	import BusyButton from '$lib/BusyButton.svelte';

@@ -107,7 +107,10 @@ export function getEmbeddableContent(url?: string): EmbeddableContent | null {
 		}
 	} else if (host === 'vimeo.com' || host === 'player.vimeo.com') {
 		// vimeo.com/123456789 or vimeo.com/channels/staffpicks/123456789
-		const id = u.pathname.split('/').filter((p) => /^\d+$/.test(p)).pop();
+		const id = u.pathname
+			.split('/')
+			.filter((p) => /^\d+$/.test(p))
+			.pop();
 		if (id) {
 			return {
 				kind: 'iframe',

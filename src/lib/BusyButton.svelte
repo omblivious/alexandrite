@@ -25,7 +25,7 @@
 
 <script lang="ts">
 	import Spinner from './Spinner.svelte';
-	import { Icon, ripple } from 'sheodox-ui';
+	import { Icon, ripple } from '@omblivious/sheodox-ui';
 	export let cl = '';
 	export let style = '';
 	export let busy = false;

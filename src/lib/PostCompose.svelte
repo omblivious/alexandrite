@@ -50,7 +50,7 @@
 
 <script lang="ts">
 	import MarkdownEditor from './MarkdownEditor.svelte';
-	import { Alert, Stack, Checkbox, TextInput, createAutoExpireToast } from 'sheodox-ui';
+	import { Alert, Stack, Checkbox, TextInput, createAutoExpireToast } from '@omblivious/sheodox-ui';
 	import EmbedCard from './feeds/posts/EmbedCard.svelte';
 	import BusyButton from './BusyButton.svelte';
 	import LanguageSelector from './LanguageSelector.svelte';

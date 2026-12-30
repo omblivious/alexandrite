@@ -5,7 +5,7 @@
 {/if}
 
 <script lang="ts">
-	import { Icon } from 'sheodox-ui';
+	import { Icon } from '@omblivious/sheodox-ui';
 
 	export let href: string;
 	export let cl = '';

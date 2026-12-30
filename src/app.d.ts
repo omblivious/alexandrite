@@ -27,4 +27,12 @@ declare global {
 }
 declare const __ALEXANDRITE_VERSION__: string;
 
+// The @omblivious/sheodox-ui fork is consumed as TypeScript source, so its
+// internal .svelte imports need an ambient declaration for tsc/svelte-check.
+declare module '*.svelte' {
+	// eslint-disable-next-line @typescript-eslint/no-explicit-any
+	const component: any;
+	export default component;
+}
+
 export {};

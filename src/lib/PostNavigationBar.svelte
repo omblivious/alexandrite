@@ -51,7 +51,7 @@
 
 <script lang="ts">
 	import { createEventDispatcher } from 'svelte';
-	import { Icon } from 'sheodox-ui';
+	import { Icon } from '@omblivious/sheodox-ui';
 	import IconButton from '$lib/IconButton.svelte';
 	import FloatingNav from './FloatingNav.svelte';
 	import FloatingNavContainer from './FloatingNavContainer.svelte';

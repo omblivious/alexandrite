@@ -82,7 +82,7 @@
 
 <script lang="ts">
 	import type { ContentViewModlog } from '$lib/content-views';
-	import { Icon, Stack } from 'sheodox-ui';
+	import { Icon, Stack } from '@omblivious/sheodox-ui';
 	import UserLink from '$lib/UserLink.svelte';
 	import RelativeTime from '$lib/RelativeTime.svelte';
 	import CommunityBadges from '$lib/feeds/posts/CommunityBadges.svelte';

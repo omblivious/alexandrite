@@ -28,7 +28,7 @@
 </Modal>
 
 <script lang="ts">
-	import { Stack, Modal } from 'sheodox-ui';
+	import { Stack, Modal } from '@omblivious/sheodox-ui';
 	import { instance, profiles, setProfile, type Profile, getFallbackProfile } from './profiles';
 	import { invalidateAll } from '$app/navigation';
 	import ManageProfile from './ManageProfile.svelte';

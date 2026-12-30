@@ -111,7 +111,7 @@
 	import CommunityContext from '$lib/community-context/CommunityContext.svelte';
 	import ModContext from '$lib/mod/ModContext.svelte';
 	import HeaderCreateMenu from './HeaderCreateMenu.svelte';
-	import { Sidebar, Header, Icon, Search, Toasts, Modals, getSxColorSchemeContext } from 'sheodox-ui';
+	import { Sidebar, Header, Icon, Search, Toasts, Modals, getSxColorSchemeContext } from '@omblivious/sheodox-ui';
 	import ProfileOverlay from '$lib/profiles/ProfileOverlay.svelte';
 	import { onDestroy, onMount } from 'svelte';
 	import AppSidebar from './AppSidebar.svelte';

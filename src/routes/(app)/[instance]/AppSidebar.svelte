@@ -84,7 +84,7 @@
 
 <script lang="ts">
 	import type { Community, CommunityFollowerView } from 'lemmy-js-client';
-	import { Stack, ExternalLink, Icon, TextInput } from 'sheodox-ui';
+	import { Stack, ExternalLink, Icon, TextInput } from '@omblivious/sheodox-ui';
 	import SidebarSubscriptionList from './SidebarSubscriptionList.svelte';
 	import { getAppContext } from '$lib/app-context';
 	import { localStorageBackedStore } from '$lib/utils';

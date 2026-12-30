@@ -19,7 +19,7 @@
 </Stack>
 
 <script lang="ts">
-	import { Stack, Tooltip } from 'sheodox-ui';
+	import { Stack, Tooltip } from '@omblivious/sheodox-ui';
 
 	export let label: string;
 	export let value: number;

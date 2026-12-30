@@ -8,7 +8,7 @@
 </Tooltip>
 
 <script lang="ts">
-	import { Tooltip, Icon } from 'sheodox-ui';
+	import { Tooltip, Icon } from '@omblivious/sheodox-ui';
 
 	export let small = false;
 	export let text = '';

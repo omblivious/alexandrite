@@ -86,7 +86,7 @@
 {/if}
 
 <script lang="ts">
-	import { Alert, Stack, Select, Search } from 'sheodox-ui';
+	import { Alert, Stack, Select, Search } from '@omblivious/sheodox-ui';
 	import PersonCard from '$lib/PersonCard.svelte';
 	import ContentViewProvider from '$lib/ContentViewProvider.svelte';
 	import CommunityHeader from '$lib/feeds/posts/CommunityHeader.svelte';

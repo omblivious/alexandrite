@@ -34,7 +34,7 @@
 </div>
 
 <script lang="ts">
-	import { Icon } from 'sheodox-ui';
+	import { Icon } from '@omblivious/sheodox-ui';
 	import Image from './Image.svelte';
 	import { profile } from './profiles/profiles';
 

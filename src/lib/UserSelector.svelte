@@ -36,7 +36,7 @@
 </div>
 
 <script lang="ts">
-	import { Search, Stack } from 'sheodox-ui';
+	import { Search, Stack } from '@omblivious/sheodox-ui';
 	import { profile } from './profiles/profiles';
 	import { Throttler, createStatefulAction } from './utils';
 	import type { Person } from 'lemmy-js-client';

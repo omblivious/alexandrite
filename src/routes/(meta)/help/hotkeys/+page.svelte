@@ -18,7 +18,7 @@
 <HotkeyTable caption="When viewing a post/comments" hotkeys={postHotkeys} />
 
 <script lang="ts">
-	import { Icon } from 'sheodox-ui';
+	import { Icon } from '@omblivious/sheodox-ui';
 	import Title from '$lib/Title.svelte';
 	import HotkeyTable from './HotkeyTable.svelte';
 

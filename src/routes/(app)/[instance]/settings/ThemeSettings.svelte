@@ -46,7 +46,7 @@
 
 <script lang="ts">
 	import { getSettingsContext, AlexandriteSettingsDefaults } from '$lib/settings-context';
-	import { Checkbox, Stack, Fieldset, Icon, Select } from 'sheodox-ui';
+	import { Checkbox, Stack, Fieldset, Icon, Select } from '@omblivious/sheodox-ui';
 	import VoteButtons from '$lib/VoteButtons.svelte';
 	import ThemeSlider from './ThemeSlider.svelte';
 

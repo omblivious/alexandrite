@@ -10,7 +10,7 @@
 
 <script lang="ts">
 	import { afterNavigate } from '$app/navigation';
-	import { Layout, LinkTabList, Stack } from 'sheodox-ui';
+	import { Layout, LinkTabList, Stack } from '@omblivious/sheodox-ui';
 
 	$: tabs = [
 		{

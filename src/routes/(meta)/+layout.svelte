@@ -14,5 +14,5 @@
 
 <script lang="ts">
 	import Logo from '$lib/Logo.svelte';
-	import { Header, Toasts } from 'sheodox-ui';
+	import { Header, Toasts } from '@omblivious/sheodox-ui';
 </script>

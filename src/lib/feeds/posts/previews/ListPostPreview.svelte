@@ -66,7 +66,7 @@
 </article>
 
 <script lang="ts">
-	import { Stack } from 'sheodox-ui';
+	import { Stack } from '@omblivious/sheodox-ui';
 	import PostTitle from '../PostTitle.svelte';
 	import PostThumbnail from '../PostThumbnail.svelte';
 	import PostTime from '../PostTime.svelte';

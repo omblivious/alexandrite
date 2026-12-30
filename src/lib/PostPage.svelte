@@ -180,7 +180,7 @@
 </div>
 
 <script lang="ts">
-	import { Select, Search, Stack, Icon, Breadcrumbs, Accordion, focus } from 'sheodox-ui';
+	import { Select, Search, Stack, Icon, Breadcrumbs, Accordion, focus } from '@omblivious/sheodox-ui';
 	import PostLayout from './feeds/posts/PostLayout.svelte';
 	import CommentTree from '$lib/comments/CommentTree.svelte';
 	import CommunitySidebar from './CommunitySidebar.svelte';

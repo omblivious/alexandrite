@@ -40,7 +40,7 @@
 <script lang="ts">
 	import { fly } from 'svelte/transition';
 	import { createEventDispatcher, onMount, onDestroy } from 'svelte';
-	import { Portal } from 'sheodox-ui';
+	import { Portal } from '@omblivious/sheodox-ui';
 	import PostPage from './PostPage.svelte';
 	import type { PostView } from 'lemmy-js-client';
 	const dispatch = createEventDispatcher<{ close: void }>();

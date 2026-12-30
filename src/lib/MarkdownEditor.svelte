@@ -100,8 +100,8 @@
 {/if}
 
 <script lang="ts">
-	import { Icon, Stack, Checkbox, Fieldset, Modal, Tooltip } from 'sheodox-ui';
-	import { genId } from 'sheodox-ui/util';
+	import { Icon, Stack, Checkbox, Fieldset, Modal, Tooltip } from '@omblivious/sheodox-ui';
+	import { genId } from '@omblivious/sheodox-ui/util';
 	import Markdown from './Markdown.svelte';
 	import IconButton from '$lib/IconButton.svelte';
 	import { tick } from 'svelte';

@@ -28,7 +28,7 @@
 </Tooltip>
 
 <script lang="ts">
-	import { Tooltip, Icon, ripple } from 'sheodox-ui';
+	import { Tooltip, Icon, ripple } from '@omblivious/sheodox-ui';
 	import Spinner from './Spinner.svelte';
 
 	export let small = false;

@@ -37,7 +37,7 @@
 
 <script lang="ts">
 	import type { Language } from 'lemmy-js-client';
-	import { Alert, Search, Checkbox, Accordion, Stack } from 'sheodox-ui';
+	import { Alert, Search, Checkbox, Accordion, Stack } from '@omblivious/sheodox-ui';
 	export let selected: number[];
 	export let languages: Language[];
 

@@ -4,7 +4,7 @@
 </Layout>
 
 <script lang="ts">
-	import { Layout, Breadcrumbs } from 'sheodox-ui';
+	import { Layout, Breadcrumbs } from '@omblivious/sheodox-ui';
 	import { profile } from '$lib/profiles/profiles';
 	import { nameAtInstance } from '$lib/nav-utils.js';
 

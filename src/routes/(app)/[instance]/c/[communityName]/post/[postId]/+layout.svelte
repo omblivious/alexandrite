@@ -19,7 +19,7 @@
 
 <script lang="ts">
 	import CommunityHeader from '$lib/feeds/posts/CommunityHeader.svelte';
-	import { Layout } from 'sheodox-ui';
+	import { Layout } from '@omblivious/sheodox-ui';
 	import Title from '$lib/Title.svelte';
 	import { communityViewToContentView } from '$lib/content-views';
 

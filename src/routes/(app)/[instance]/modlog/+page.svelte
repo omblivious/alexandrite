@@ -26,7 +26,7 @@
 </Layout>
 
 <script lang="ts">
-	import { Alert, Layout, Stack } from 'sheodox-ui';
+	import { Alert, Layout, Stack } from '@omblivious/sheodox-ui';
 	import { profile } from '$lib/profiles/profiles';
 	export let data;
 </script>

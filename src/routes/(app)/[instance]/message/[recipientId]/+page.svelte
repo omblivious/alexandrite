@@ -9,7 +9,7 @@
 </Layout>
 
 <script lang="ts">
-	import { Layout, Alert, Stack } from 'sheodox-ui';
+	import { Layout, Alert, Stack } from '@omblivious/sheodox-ui';
 	import Title from '$lib/Title.svelte';
 	import PrivateMessageCompose from '$lib/PrivateMessageCompose.svelte';
 	export let data;

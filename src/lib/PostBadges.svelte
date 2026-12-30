@@ -15,7 +15,7 @@
 {/if}
 
 <script lang="ts">
-	import { Icon, Tooltip } from 'sheodox-ui';
+	import { Icon, Tooltip } from '@omblivious/sheodox-ui';
 	import type { Post } from 'lemmy-js-client';
 
 	export let post: Post;

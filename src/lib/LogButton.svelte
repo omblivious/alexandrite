@@ -9,7 +9,7 @@
 {/if}
 
 <script lang="ts">
-	import { Icon, Tooltip, ripple } from 'sheodox-ui';
+	import { Icon, Tooltip, ripple } from '@omblivious/sheodox-ui';
 
 	export let text = 'Log This';
 	export let small = true;

@@ -154,7 +154,7 @@
 {/key}
 
 <script lang="ts">
-	import { Accordion, Stack, ExternalLink, Icon } from 'sheodox-ui';
+	import { Accordion, Stack, ExternalLink, Icon } from '@omblivious/sheodox-ui';
 	import PostsPage from '$lib/feeds/posts/PostsPage.svelte';
 	import UserCounts from '$lib/UserCounts.svelte';
 	import Markdown from '$lib/Markdown.svelte';

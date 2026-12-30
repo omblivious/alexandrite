@@ -38,7 +38,7 @@
 </Layout>
 
 <script lang="ts">
-	import { ExternalLink, TabList, Tab, Layout } from 'sheodox-ui';
+	import { ExternalLink, TabList, Tab, Layout } from '@omblivious/sheodox-ui';
 	import { profile } from '$lib/profiles/profiles';
 	export let data;
 

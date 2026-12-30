@@ -48,7 +48,7 @@
 </Tooltip>
 
 <script lang="ts">
-	import { Stack, Tooltip } from 'sheodox-ui';
+	import { Stack, Tooltip } from '@omblivious/sheodox-ui';
 	import Avatar from './Avatar.svelte';
 	import NameAtInstance from './NameAtInstance.svelte';
 	import type { Person } from 'lemmy-js-client';

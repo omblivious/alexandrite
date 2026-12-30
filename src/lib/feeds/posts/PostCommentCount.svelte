@@ -8,7 +8,7 @@
 <span class="sr-only">Comments</span>
 
 <script lang="ts">
-	import { Icon } from 'sheodox-ui';
+	import { Icon } from '@omblivious/sheodox-ui';
 	import type { PostView } from 'lemmy-js-client';
 	export let postView: PostView;
 </script>

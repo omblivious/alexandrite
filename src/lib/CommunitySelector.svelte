@@ -39,7 +39,7 @@
 </div>
 
 <script lang="ts">
-	import { Search, Stack } from 'sheodox-ui';
+	import { Search, Stack } from '@omblivious/sheodox-ui';
 	import { getAppContext } from './app-context';
 	import CommunityLink from './CommunityLink.svelte';
 	import { profile } from './profiles/profiles';

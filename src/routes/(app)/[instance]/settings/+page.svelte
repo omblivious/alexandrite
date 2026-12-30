@@ -24,7 +24,7 @@
 
 <script lang="ts">
 	import { getSettingsContext, NSFWHandlingOptions } from '$lib/settings-context';
-	import { Stack, Checkbox } from 'sheodox-ui';
+	import { Stack, Checkbox } from '@omblivious/sheodox-ui';
 	import FeedLayoutSettings from '$lib/FeedLayoutSettings.svelte';
 	import DescriptiveToggles from '$lib/DescriptiveToggles.svelte';
 	import FeedPostLayoutSettings from './FeedPostLayoutSettings.svelte';

@@ -6,6 +6,6 @@
 </Layout>
 
 <script lang="ts">
-	import { Layout } from 'sheodox-ui';
+	import { Layout } from '@omblivious/sheodox-ui';
 	import Title from '$lib/Title.svelte';
 </script>

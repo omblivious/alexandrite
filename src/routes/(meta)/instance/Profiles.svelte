@@ -45,7 +45,7 @@
 		setProfile,
 		gotoInstance
 	} from '$lib/profiles/profiles';
-	import { Accordion, Stack } from 'sheodox-ui';
+	import { Accordion, Stack } from '@omblivious/sheodox-ui';
 	import Avatar from '$lib/Avatar.svelte';
 	import IconButton from '$lib/IconButton.svelte';
 	import { createStatefulAction } from '$lib/utils';

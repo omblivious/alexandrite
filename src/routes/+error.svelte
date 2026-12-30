@@ -37,6 +37,6 @@
 <script lang="ts">
 	import { page } from '$app/stores';
 	import Logo from '$lib/Logo.svelte';
-	import { Header, Stack } from 'sheodox-ui';
+	import { Header, Stack } from '@omblivious/sheodox-ui';
 	import Title from '$lib/Title.svelte';
 </script>

@@ -12,7 +12,7 @@
 </DescriptiveToggles>
 
 <script lang="ts">
-	import { Checkbox, Fieldset } from 'sheodox-ui';
+	import { Checkbox, Fieldset } from '@omblivious/sheodox-ui';
 	import DescriptiveToggles from '$lib/DescriptiveToggles.svelte';
 	import { PostPreviewLayoutOptions, getSettingsContext } from '$lib/settings-context';
 

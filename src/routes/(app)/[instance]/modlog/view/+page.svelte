@@ -90,7 +90,7 @@
 </Layout>
 
 <script lang="ts">
-	import { Layout, Stack, Pagination } from 'sheodox-ui';
+	import { Layout, Stack, Pagination } from '@omblivious/sheodox-ui';
 	import ModlogAction from './ModlogAction.svelte';
 	import { getAppContext } from '$lib/app-context';
 	import type { ModlogActionType } from 'lemmy-js-client';

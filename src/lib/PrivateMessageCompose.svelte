@@ -20,7 +20,7 @@
 
 <script lang="ts">
 	import type { Person, PrivateMessageResponse, PrivateMessageView } from 'lemmy-js-client';
-	import { Stack, Alert } from 'sheodox-ui';
+	import { Stack, Alert } from '@omblivious/sheodox-ui';
 	import UserLink from './UserLink.svelte';
 	import { createEventDispatcher, onMount } from 'svelte';
 	import CommentEditor from './comments/CommentEditor.svelte';

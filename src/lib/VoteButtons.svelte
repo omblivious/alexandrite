@@ -100,7 +100,7 @@
 </div>
 
 <script lang="ts">
-	import { Icon, Tooltip, ripple } from 'sheodox-ui';
+	import { Icon, Tooltip, ripple } from '@omblivious/sheodox-ui';
 	import { createEventDispatcher } from 'svelte';
 	import Spinner from './Spinner.svelte';
 	import { profile } from './profiles/profiles';

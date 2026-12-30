@@ -5,5 +5,5 @@
 </Layout>
 
 <script lang="ts">
-	import { Layout, Stack } from 'sheodox-ui';
+	import { Layout, Stack } from '@omblivious/sheodox-ui';
 </script>

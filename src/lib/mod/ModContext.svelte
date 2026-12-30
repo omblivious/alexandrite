@@ -37,10 +37,10 @@
 {/if}
 
 <script lang="ts">
-	import { Modal, Icon, TextInput, Stack, Checkbox } from 'sheodox-ui';
+	import { Modal, Icon, TextInput, Stack, Checkbox } from '@omblivious/sheodox-ui';
 	import { writable } from 'svelte/store';
 	import { setModContext, type ModAction, type ModContext } from './mod-context';
-	import { showPromptModal, createAutoExpireToast } from 'sheodox-ui';
+	import { showPromptModal, createAutoExpireToast } from '@omblivious/sheodox-ui';
 	import { profile } from '$lib/profiles/profiles';
 	import { getCommunityContext } from '$lib/community-context/community-context';
 	import { getAppContext } from '$lib/app-context';

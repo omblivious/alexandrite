@@ -12,7 +12,7 @@
 {/if}
 
 <script lang="ts">
-	import { Tooltip } from 'sheodox-ui';
+	import { Tooltip } from '@omblivious/sheodox-ui';
 	import type { Community, Person } from 'lemmy-js-client';
 	import { profile } from '$lib/profiles/profiles';
 	import { getCommunityContext } from '$lib/community-context/community-context';

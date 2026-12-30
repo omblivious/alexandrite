@@ -33,7 +33,7 @@
 
 <script lang="ts">
 	import type { PostReportView, PostView } from 'lemmy-js-client';
-	import { Stack, Icon } from 'sheodox-ui';
+	import { Stack, Icon } from '@omblivious/sheodox-ui';
 	import Image from '$lib/Image.svelte';
 
 	export let postView: PostView | PostReportView;

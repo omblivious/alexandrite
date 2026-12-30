@@ -15,7 +15,7 @@
 </Stack>
 
 <script lang="ts">
-	import { Stack } from 'sheodox-ui';
+	import { Stack } from '@omblivious/sheodox-ui';
 	import type { CommentView } from 'lemmy-js-client';
 	import UserLink from '$lib/UserLink.svelte';
 	import Markdown from '$lib/Markdown.svelte';

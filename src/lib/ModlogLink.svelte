@@ -3,7 +3,7 @@
 >
 
 <script lang="ts">
-	import { Icon } from 'sheodox-ui';
+	import { Icon } from '@omblivious/sheodox-ui';
 	import { profile } from '$lib/profiles/profiles';
 
 	export let communityId: number | undefined = undefined;
