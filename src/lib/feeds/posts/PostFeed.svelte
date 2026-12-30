@@ -52,6 +52,7 @@
 						{#if contentView.type === 'post'}
 							<PostLayout
 								postView={contentView.view}
+								crossPosts={contentView.crossPosts}
 								on:overlay
 								on:expand-content={onPostExpandContent}
 								expandPostContent={postsWithInlineExpandedContent.has(contentView.view.post.id)}

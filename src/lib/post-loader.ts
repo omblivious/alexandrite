@@ -1,6 +1,7 @@
 import type { CommentView, PostView } from 'lemmy-js-client';
 import type { ApiFeedLoad } from './feed-query';
 import { postViewToContentView, type ContentView, commentViewToContentView } from './content-views';
+import { collapseCrossPosts } from './feeds/posts/post-utils';
 import { parseDate } from './utils';
 
 interface MorePage<T> {
@@ -9,7 +10,11 @@ interface MorePage<T> {
 	response?: T;
 }
 export const getContentViews = (postViews: PostView[], commentViews: CommentView[], type?: string, sort?: string) => {
-	const content = [...postViews.map(postViewToContentView), ...commentViews.map(commentViewToContentView)];
+	// collapse crossposts (same url) into the kept post's crossPosts list, issue #86
+	const content = [
+		...collapseCrossPosts(postViews).map(({ view, crossPosts }) => postViewToContentView(view, crossPosts)),
+		...commentViews.map(commentViewToContentView)
+	];
 
 	// for the "Overview" type (on user pages), we need to sort things ourselves as we need
 	// to merge in both types of content and show them in some reasonable order

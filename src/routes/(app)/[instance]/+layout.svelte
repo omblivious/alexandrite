@@ -194,6 +194,10 @@
 			'comment-default-sort',
 			AlexandriteSettingsDefaults.commentDefaultSort
 		),
+		autoExpandComments = localStorageBackedStore(
+			'auto-expand-comments',
+			AlexandriteSettingsDefaults.autoExpandComments
+		),
 		navSidebarOpen = writable(false),
 		navSidebarDocked = localStorageBackedStore('nav-sidebar-docked', AlexandriteSettingsDefaults.navSidebarDocked),
 		colorScheme = localStorageBackedStore('color-scheme', AlexandriteSettingsDefaults.colorScheme),
@@ -286,6 +290,7 @@
 		postCardLayoutLeftAlignedButtons,
 		postCardLayoutFrostedGlassBackground,
 		commentDefaultSort,
+		autoExpandComments,
 		showModlogWarning,
 		showModlogWarningModerated
 	});

@@ -226,7 +226,7 @@
 	export let crossPosts: PostView[] | null = null;
 
 	const showNewCommentComposer = localStorageBackedStore('show-new-comment-composer', true);
-	const { sidebarVisible, nsfwImageHandling, commentDefaultSort } = getSettingsContext();
+	const { sidebarVisible, nsfwImageHandling, commentDefaultSort, autoExpandComments } = getSettingsContext();
 	const { screenDimensions } = getAppContext();
 
 	let commentAPIs: CommentAPI[] | undefined;
@@ -528,6 +528,7 @@
 			// revert to the failed page, so it can be retried
 			commentsPageNum--;
 		}
+		autoExpandPass();
 	}
 
 	async function expandComment(e: CustomEvent<number>) {
@@ -547,7 +548,32 @@
 
 		commentExpandLoadingIds.delete(e.detail);
 		commentExpandLoadingIds = commentExpandLoadingIds;
+		autoExpandPass();
 	}
+
+	// ids we've already asked to auto-expand, so repeated passes terminate
+	const autoExpandedCommentIds = new Set<number>();
+
+	// when the setting is on, expand every comment that has replies but hasn't had its
+	// children loaded yet. runs after each page load / expand so newly loaded children get
+	// expanded too (recursively, bounded by the API's max_depth and the tried-ids set).
+	function autoExpandPass() {
+		if (!$autoExpandComments) {
+			return;
+		}
+		for (const cv of commentViews) {
+			if (
+				cv.counts.child_count > 0 &&
+				!autoExpandedCommentIds.has(cv.comment.id) &&
+				!commentExpandLoadingIds.has(cv.comment.id)
+			) {
+				autoExpandedCommentIds.add(cv.comment.id);
+				expandComment({ detail: cv.comment.id } as CustomEvent<number>);
+			}
+		}
+	}
+
+	onMount(() => autoExpandPass());
 
 	$: links = [
 		{

@@ -17,7 +17,15 @@ const config = {
 			directives: {
 				'script-src': ['self'],
 				'frame-ancestors': ['none'],
-				'frame-src': ['none']
+				// embed origins used by UrlEmbed.svelte (YouTube/Vimeo/RedGifs/Twitter/Bluesky)
+				'frame-src': [
+					'self',
+					'https://www.youtube-nocookie.com',
+					'https://player.vimeo.com',
+					'https://www.redgifs.com',
+					'https://platform.twitter.com',
+					'https://embed.bsky.app'
+				]
 			}
 		}
 	}

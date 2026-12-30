@@ -93,6 +93,9 @@
 							{#if probablyImage}
 								<Icon icon="image" />
 							{/if}
+							{#if isEmbeddableUrl}
+								<Icon icon="video" />
+							{/if}
 						{/if}
 						<span class="sr-only">{text}</span>
 					</button>
@@ -177,7 +180,7 @@
 	import { nameAtInstance } from '$lib/nav-utils';
 	import PostVoteButtons from './PostVoteButtons.svelte';
 	import { createEventDispatcher } from 'svelte';
-	import { hasImageExtension, type PostLayoutAPI } from './post-utils';
+	import { hasImageExtension, getEmbeddableContent, type PostLayoutAPI } from './post-utils';
 	import PostCommentCount from './PostCommentCount.svelte';
 	import { getCommunityContext } from '$lib/community-context/community-context';
 	import { goto } from '$app/navigation';
@@ -216,7 +219,8 @@
 	$: probablyImage = hasImageExtension(postView.post.url || '');
 	$: hasBody = !!postView.post.body;
 	$: hasEmbedText = !!postView.post.embed_title;
-	$: hasEmbeddableContent = probablyImage || hasBody || hasEmbedText;
+	$: isEmbeddableUrl = !!getEmbeddableContent(postView.post.url);
+	$: hasEmbeddableContent = probablyImage || hasBody || hasEmbedText || isEmbeddableUrl;
 	$: isMyPost = postView.creator.local && postView.creator.name === username;
 	$: isCommunityModerator =
 		$siteMeta.my_user?.moderates?.some((m) => m.community.id === postView.community.id) ?? false;

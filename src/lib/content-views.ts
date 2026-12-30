@@ -60,6 +60,8 @@ export interface ContentViewPost extends CV {
 	type: 'post';
 	view: PostView;
 	communityId: number;
+	// crossposts of this post's url collapsed out of the feed (issue #86)
+	crossPosts?: PostView[];
 }
 export interface ContentViewPostReport extends CV {
 	type: 'post-report';
@@ -137,14 +139,15 @@ export type ContentViewModlog =
 
 export type ContentViewType = ContentView['type'];
 
-export const postViewToContentView = (view: PostView): ContentViewPost => {
+export const postViewToContentView = (view: PostView, crossPosts?: PostView[]): ContentViewPost => {
 	return {
 		type: 'post',
 		view,
 		id: view.post.id,
 		score: view.counts.score,
 		published: view.post.published,
-		communityId: view.community.id
+		communityId: view.community.id,
+		crossPosts
 	};
 };
 

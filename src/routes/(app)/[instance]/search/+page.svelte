@@ -227,7 +227,7 @@
 	}
 
 	function getContentViews(data: ApiSearchRes) {
-		const posts = data.posts.map(postViewToContentView),
+		const posts = data.posts.map((p) => postViewToContentView(p)),
 			comments = data.comments.map(commentViewToContentView),
 			communities = data.communities.map(communityViewToContentView),
 			users = data.users.map(personViewToContentView);

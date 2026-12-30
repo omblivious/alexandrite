@@ -4,6 +4,9 @@
 		<Checkbox bind:checked={$loadImagesAsWebp}>Load images as <code>.webp</code></Checkbox>
 		<Checkbox bind:checked={$showModlogWarning}>Show modlog content warning</Checkbox>
 		<Checkbox bind:checked={$showRelativeDates}>Show relative dates</Checkbox>
+		<Checkbox bind:checked={$autoExpandComments}
+			>Auto-expand comment replies (loads all replies when a post opens)</Checkbox
+		>
 		{#if isModerator}
 			<Checkbox bind:checked={$showModlogWarningModerated}
 				>Show modlog content warning (for communities you moderate)</Checkbox
@@ -34,6 +37,7 @@
 		nsfwImageHandling,
 		navSidebarDocked,
 		loadImagesAsWebp,
+		autoExpandComments,
 		showModlogWarning,
 		showModlogWarningModerated,
 		showRelativeDates

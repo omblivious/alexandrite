@@ -94,6 +94,8 @@ export interface AlexandriteSettings {
 	loadImagesAsWebp: boolean;
 	feedLayout: FeedLayout;
 	commentDefaultSort: CommentSortType;
+	// automatically expand comment replies instead of showing a 'Load N replies' button
+	autoExpandComments: boolean;
 	postPreviewLayout: PostPreviewLayout;
 	postListLayoutContentPreview: boolean;
 	postCardLayoutLeftAlignedButtons: boolean;
@@ -127,6 +129,7 @@ export const AlexandriteSettingsDefaults: AlexandriteSettings = {
 	postCardLayoutLeftAlignedButtons: true,
 	postCardLayoutFrostedGlassBackground: true,
 	commentDefaultSort: 'Hot',
+	autoExpandComments: false,
 	showModlogWarning: true,
 	showModlogWarningModerated: true
 };

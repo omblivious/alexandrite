@@ -6,6 +6,9 @@
 </style>
 
 <div class="embed-content f-column gap-2">
+	{#if embeddable}
+		<UrlEmbed embed={embeddable} />
+	{/if}
 	<PostEmbed {postView} />
 	{#if hasBody}
 		<PostBody {postView} />
@@ -24,10 +27,12 @@
 	import PostBody from './previews/PostBody.svelte';
 	import Image from '$lib/Image.svelte';
 	import PostEmbed from './PostEmbed.svelte';
-	import { hasImageExtension } from './post-utils';
+	import UrlEmbed from './UrlEmbed.svelte';
+	import { hasImageExtension, getEmbeddableContent } from './post-utils';
 
 	export let postView: PostView;
 
+	$: embeddable = getEmbeddableContent(postView.post.url);
 	$: probablyImage = hasImageExtension(postView.post.url || '');
 	$: hasBody = !!postView.post.body;
 </script>
